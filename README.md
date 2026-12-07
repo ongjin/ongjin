@@ -13,11 +13,11 @@
 ### 최근 블로그 글
 
 <!-- BLOG-POST-LIST:START -->
+- [‘피묻은 트로피’를 고쳤는데 평가 문장 39,172개의 결과는 그대로였다](https://zerry.co.kr/blog/garu-trophy-missing-space)
 - [RSS 링크를 추가한 날, 배포에 쓴 AI 토큰이 구현 때의 4.6배였다](https://zerry.co.kr/blog/ai-token-spend-no-commit)
 - [모의 테스트를 통과했는데 GPT는 왜 자신이 짠 정렬 코드를 반려했을까](https://zerry.co.kr/blog/ai-review-postgres-json-binding)
 - [Docker는 왜 빈 네트워크를 지울 때 사라진 컨테이너 네 개의 이름을 댔을까](https://zerry.co.kr/blog/docker-network-active-endpoints)
 - [Next.js 링크 이동의 RSC 응답을 서비스 워커에 저장했더니 오프라인 링크 이동은 저장한 적 없는 주소를 요청했다](https://zerry.co.kr/blog/service-worker-next-link-offline)
-- [Next.js 배포 뒤 옛 화면을 따라가 보니 CDN용 stale-while-revalidate를 브라우저가 쓰고 있었다](https://zerry.co.kr/blog/browser-stale-while-revalidate-html)
 <!-- BLOG-POST-LIST:END -->
 
 > 매일 자정(UTC) GitHub Actions가 [zerry.co.kr/feed.xml](https://zerry.co.kr/feed.xml)에서 자동 동기화합니다.
