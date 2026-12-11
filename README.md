@@ -13,11 +13,11 @@
 ### 최근 블로그 글
 
 <!-- BLOG-POST-LIST:START -->
+- [글 요약을 잘못 보냈는데 API는 200을 줬다. 모르는 필드는 거절해야 할까](https://zerry.co.kr/blog/api-unknown-field)
 - [한국&lpar;.kr&rpar; 사이트 3,503곳에 양자내성 키 교환을 제안했더니 받아들인 곳은 대부분 해외 CDN·클라우드에 있거나 카페24 쇼핑몰이었다](https://zerry.co.kr/blog/korean-sites-pq-key-exchange)
 - [‘피묻은 트로피’를 고쳤는데 평가 문장 39,172개의 결과는 그대로였다](https://zerry.co.kr/blog/garu-trophy-missing-space)
 - [RSS 링크를 추가한 날, 배포에 쓴 AI 토큰이 구현 때의 4.6배였다](https://zerry.co.kr/blog/ai-token-spend-no-commit)
 - [모의 테스트를 통과했는데 GPT는 왜 자신이 짠 정렬 코드를 반려했을까](https://zerry.co.kr/blog/ai-review-postgres-json-binding)
-- [Docker는 왜 빈 네트워크를 지울 때 사라진 컨테이너 네 개의 이름을 댔을까](https://zerry.co.kr/blog/docker-network-active-endpoints)
 <!-- BLOG-POST-LIST:END -->
 
 > 매일 자정(UTC) GitHub Actions가 [zerry.co.kr/feed.xml](https://zerry.co.kr/feed.xml)에서 자동 동기화합니다.
