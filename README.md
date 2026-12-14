@@ -13,11 +13,11 @@
 ### 최근 블로그 글
 
 <!-- BLOG-POST-LIST:START -->
+- [메모만 고쳤는데 왜 저장을 막을까? 직접 만든 SQL 에디터 GridNib에서 해 본 실험](https://zerry.co.kr/blog/gridnib-edit-before-commit)
+- [블로그 홈은 123번 모두 열렸다. 그날 DB 교체를 무중단이라고 써도 될까](https://zerry.co.kr/blog/availability-by-operation)
 - [같은 버그 두 개를 AI에 맡기고 AGENTS.md를 여덟 줄에서 네 줄로 줄여 봤다](https://zerry.co.kr/blog/agents-md-half)
 - [글 요약을 잘못 보냈는데 API는 200을 줬다. 모르는 필드는 거절해야 할까](https://zerry.co.kr/blog/api-unknown-field)
 - [한국&lpar;.kr&rpar; 사이트 3,503곳에 양자내성 키 교환을 제안했더니 받아들인 곳은 대부분 해외 CDN·클라우드에 있거나 카페24 쇼핑몰이었다](https://zerry.co.kr/blog/korean-sites-pq-key-exchange)
-- [‘피묻은 트로피’를 고쳤는데 평가 문장 39,172개의 결과는 그대로였다](https://zerry.co.kr/blog/garu-trophy-missing-space)
-- [RSS 링크를 추가한 날, 배포에 쓴 AI 토큰이 구현 때의 4.6배였다](https://zerry.co.kr/blog/ai-token-spend-no-commit)
 <!-- BLOG-POST-LIST:END -->
 
 > 매일 자정(UTC) GitHub Actions가 [zerry.co.kr/feed.xml](https://zerry.co.kr/feed.xml)에서 자동 동기화합니다.
