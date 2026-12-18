@@ -13,11 +13,11 @@
 ### 최근 블로그 글
 
 <!-- BLOG-POST-LIST:START -->
+- [java.sql.Date가 받아 준 2월 30일](https://zerry.co.kr/blog/java-february-30)
 - [자정을 넘긴 예약 글에 AI는 어느 날짜를 찍을까?](https://zerry.co.kr/blog/ai-when-to-ask)
 - [메모만 고쳤는데 왜 저장을 막을까? 직접 만든 SQL 에디터 GridNib에서 해 본 실험](https://zerry.co.kr/blog/gridnib-edit-before-commit)
 - [블로그 홈은 123번 모두 열렸다. 그날 DB 교체를 무중단이라고 써도 될까](https://zerry.co.kr/blog/availability-by-operation)
 - [같은 버그 두 개를 AI에 맡기고 AGENTS.md를 여덟 줄에서 네 줄로 줄여 봤다](https://zerry.co.kr/blog/agents-md-half)
-- [글 요약을 잘못 보냈는데 API는 200을 줬다. 모르는 필드는 거절해야 할까](https://zerry.co.kr/blog/api-unknown-field)
 <!-- BLOG-POST-LIST:END -->
 
 > 매일 자정(UTC) GitHub Actions가 [zerry.co.kr/feed.xml](https://zerry.co.kr/feed.xml)에서 자동 동기화합니다.
