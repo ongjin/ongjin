@@ -1,14 +1,14 @@
-<h1 align="center">Yongjin&nbsp;Cho</h1>
+# 조용진 · Yongjin Cho
 
-<p align="center">
-  <a href="https://zerry.co.kr">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3500&pause=800&color=7AA2F7&center=true&vCenter=true&width=720&height=55&lines=Backend+Engineer+%7C+Java+%26+TypeScript;Self-hosted+infra:+OCI+%2B+Docker+%2B+Postgres;Korean+NLP+in+the+browser+(garu,+1.7MB+WASM);I+build+my+own+tools,+then+blog+about+them" alt="typing" />
-  </a>
-</p>
+Java와 Spring으로 헬스케어 서비스의 백엔드를 개발하고 운영합니다. 회사에서는 API와 AWS 인프라, 배포를 맡고 있습니다. 개인 프로젝트로 DB 편집기 GridNib과 한국어 형태소 분석기 가루(Garu)를 만듭니다.
 
-<p align="center">안녕하세요, 백엔드 개발자 조용진입니다.</p>
+[이력서](https://zerry.co.kr/resume) · [포트폴리오](https://zerry.co.kr/portfolio) · [기술 블로그](https://zerry.co.kr/blog) · [채용 제안과 협업 문의](https://zerry.co.kr/contact)
 
----
+### 직접 해결한 문제
+
+- **[헬스케어 서비스 배포](https://zerry.co.kr/portfolio/healthcare-platform)** · 수동으로 약 20분 걸리던 배포를 Jenkins로 자동화했습니다. 배포 파일의 서명까지 확인하는 데 평균 3분이 걸립니다.
+- **[GridNib](https://zerry.co.kr/portfolio/gridnib)** · 서버에서 0.5ms 걸린 쿼리의 결과를 앱에서 보려면 30초를 기다려야 했습니다. 한 행마다 요청을 보내던 방식을 바꾸자 첫 250행을 128ms에 받았습니다.
+- **[가루](https://github.com/ongjin/garu)** · 브라우저에서 한국어를 분석하도록 Rust로 만들어 WebAssembly로 배포합니다. 음성 합성 개발자가 [‘3권’에서 숫자가 사라진다고 알려 주셨습니다](https://github.com/ongjin/garu/issues/15). [오류 12개 중 9개만 고쳐 배포한 이유](https://zerry.co.kr/blog/garu-three-cache-entries)를 적었습니다.
 
 ### 최근 블로그 글
 
@@ -24,10 +24,10 @@
 
 ---
 
-### Featured Open Source
+### 오픈소스
 
-- [garu](https://github.com/ongjin/garu) — 초경량 한국어 형태소 분석기. 1MB 모델로 브라우저에서 실행(WASM). npm: `garu-ko`
-- [handdrawn-diagrams](https://github.com/ongjin/handdrawn-diagrams) — 손글씨/Excalidraw 스타일 다이어그램 스킬. rough.js + 손글씨 폰트 → 헤드리스 PNG 렌더.
+- [가루](https://github.com/ongjin/garu) · [브라우저에서 한국어 분석해 보기](https://garu.zerry.co.kr) · [npm 패키지](https://www.npmjs.com/package/garu-ko)
+- [handdrawn-diagrams](https://github.com/ongjin/handdrawn-diagrams) · rough.js와 손글씨 폰트로 다이어그램을 그려 PNG로 저장합니다.
 
 ---
 
@@ -72,13 +72,6 @@
 ![Claude Code](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=anthropic&logoColor=white)
 ![Codex CLI](https://img.shields.io/badge/Codex_CLI-412991?style=flat-square&logo=openai&logoColor=white)
 ![Antigravity CLI](https://img.shields.io/badge/Antigravity_CLI-4285F4?style=flat-square&logo=google&logoColor=white)
-
----
-
-### Links
-[![Portfolio](https://img.shields.io/badge/Portfolio_&_Blog-zerry.co.kr-2563EB?style=flat-square)](https://zerry.co.kr)
-
-[조용진 기술 블로그 — zerry.co.kr](https://zerry.co.kr) · [블로그 글 목록](https://zerry.co.kr/blog) · [이력서](https://zerry.co.kr/resume)
 
 ---
 
