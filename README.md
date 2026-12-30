@@ -13,11 +13,11 @@ Java와 Spring으로 헬스케어 서비스의 백엔드를 개발하고 운영�
 ### 최근 블로그 글
 
 <!-- BLOG-POST-LIST:START -->
+- [Opus 5.6에 토크나이저를 부탁했는데 답은 Opus 5.5가 썼다](https://zerry.co.kr/blog/opus-56-refusal-fallback)
 - [AI한테 버그를 맡길 때 내 추측도 같이 적어야 할까?](https://zerry.co.kr/blog/ai-wrong-diagnosis)
 - [‘3권’을 ‘ㄴ데’로 읽은 한국어 형태소 분석기](https://zerry.co.kr/blog/garu-three-cache-entries)
 - [112만 자를 읽고도 요금표를 못 찾은 수집기](https://zerry.co.kr/blog/price-page-cutoff)
 - [SQLite에서 4바이트가 여덟 글자로 바뀐 이유](https://zerry.co.kr/blog/sqlite-blob-roundtrip)
-- [java.sql.Date가 받아 준 2월 30일](https://zerry.co.kr/blog/java-february-30)
 <!-- BLOG-POST-LIST:END -->
 
 > 매일 자정(UTC) GitHub Actions가 [zerry.co.kr/feed.xml](https://zerry.co.kr/feed.xml)에서 자동 동기화합니다.
